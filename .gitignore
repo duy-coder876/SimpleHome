@@ -1,0 +1,19 @@
+# Thư mục NetBeans tạo tự động
+/build/
+/dist/
+
+# Cấu hình riêng trên từng máy
+/nbproject/private/
+
+# File Java đã biên dịch
+*.class
+
+# File nhật ký
+*.log
+
+# File tạm
+*.tmp
+
+# File hệ điều hành
+.DS_Store
+Thumbs.db

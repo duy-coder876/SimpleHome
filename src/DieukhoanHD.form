@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JDialogFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="2"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel3" alignment="0" max="32767" attributes="0"/>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel3" alignment="0" max="32767" attributes="0"/>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JPanel" name="jPanel3">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="fa" green="f7" red="f5" type="rgb"/>
+        </Property>
+      </Properties>
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Component id="jLabel16" alignment="0" pref="796" max="32767" attributes="0"/>
+              <Group type="102" alignment="1" attributes="0">
+                  <EmptySpace max="32767" attributes="0"/>
+                  <Component id="jButton1" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace max="-2" attributes="0"/>
+              </Group>
+              <Group type="103" rootIndex="1" groupAlignment="0" attributes="0">
+                  <Component id="jScrollPane2" alignment="0" pref="796" max="32767" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <EmptySpace min="-2" pref="27" max="-2" attributes="0"/>
+                  <Component id="jLabel16" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace pref="434" max="32767" attributes="0"/>
+                  <Component id="jButton1" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="14" max="-2" attributes="0"/>
+              </Group>
+              <Group type="103" rootIndex="1" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="1" attributes="0">
+                      <EmptySpace pref="86" max="32767" attributes="0"/>
+                      <Component id="jScrollPane2" min="-2" pref="385" max="-2" attributes="0"/>
+                      <EmptySpace pref="52" max="32767" attributes="0"/>
+                  </Group>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Container class="javax.swing.JScrollPane" name="jScrollPane2">
+          <AuxValues>
+            <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+          </AuxValues>
+
+          <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+          <SubComponents>
+            <Component class="javax.swing.JTextArea" name="jTextArea1">
+              <Properties>
+                <Property name="columns" type="int" value="20"/>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="14" style="0"/>
+                </Property>
+                <Property name="lineWrap" type="boolean" value="true"/>
+                <Property name="rows" type="int" value="5"/>
+                <Property name="text" type="java.lang.String" value="&#x110;I&#x1ec0;U KHO&#x1ea2;N H&#x1ee2;P &#x110;&#x1ed2;NG THU&#xca; PH&#xd2;NG&#xa;1. B&#xca;N CHO THU&#xca; &#x2014; CH&#x1ee6; NH&#xc0;&#xa;&#xa;B&#xea;n cho thu&#xea; c&#xf3; tr&#xe1;ch nhi&#x1ec7;m:&#xa;&#xa;Cung c&#x1ea5;p ph&#xf2;ng &#x1edf; &#x111;&#xfa;ng theo th&#x1ecf;a thu&#x1ead;n gi&#x1eef;a hai b&#xea;n.&#xa;&#x110;&#x1ea3;m b&#x1ea3;o ph&#xf2;ng &#x1edf; c&#xf3; &#x111;&#x1ea7;y &#x111;&#x1ee7; c&#xe1;c ti&#x1ec7;n nghi, thi&#x1ebf;t b&#x1ecb; &#x111;&#xe3; cam k&#x1ebf;t trong h&#x1ee3;p &#x111;&#x1ed3;ng.&#xa;&#x110;&#x1ea3;m b&#x1ea3;o quy&#x1ec1;n s&#x1eed; d&#x1ee5;ng ph&#xf2;ng h&#x1ee3;p ph&#xe1;p cho b&#xea;n thu&#xea; trong th&#x1edd;i gian thu&#xea;.&#xa;&#x110;&#x1ea3;m b&#x1ea3;o an ninh, tr&#x1ead;t t&#x1ef1; v&#xe0; an to&#xe0;n c&#x1a1; b&#x1ea3;n t&#x1ea1;i khu v&#x1ef1;c cho thu&#xea;.&#xa;Th&#x1ef1;c hi&#x1ec7;n b&#x1ea3;o tr&#xec;, s&#x1eed;a ch&#x1eef;a c&#xe1;c h&#x1b0; h&#x1ecf;ng do hao m&#xf2;n t&#x1ef1; nhi&#xea;n ho&#x1eb7;c do l&#x1ed7;i k&#x1ef9; thu&#x1ead;t kh&#xf4;ng ph&#x1ea3;i t&#x1eeb; b&#xea;n thu&#xea;.&#xa;Th&#xf4;ng b&#xe1;o tr&#x1b0;&#x1edb;c cho b&#xea;n thu&#xea; n&#x1ebf;u c&#x1ea7;n ki&#x1ec3;m tra, s&#x1eed;a ch&#x1eef;a ho&#x1eb7;c b&#x1ea3;o tr&#xec; ph&#xf2;ng.&#xa;Kh&#xf4;ng t&#x1ef1; &#xfd; v&#xe0;o ph&#xf2;ng c&#x1ee7;a b&#xea;n thu&#xea; khi ch&#x1b0;a c&#xf3; s&#x1ef1; &#x111;&#x1ed3;ng &#xfd;, tr&#x1eeb; tr&#x1b0;&#x1edd;ng h&#x1ee3;p kh&#x1ea9;n c&#x1ea5;p nh&#x1b0; ch&#xe1;y n&#x1ed5;, r&#xf2; r&#x1ec9; n&#x1b0;&#x1edb;c, s&#x1ef1; c&#x1ed1; &#x111;i&#x1ec7;n ho&#x1eb7;c c&#xe1;c t&#xec;nh hu&#x1ed1;ng nguy hi&#x1ec3;m kh&#xe1;c.&#xa;2. B&#xca;N THU&#xca; &#x2014; KH&#xc1;CH THU&#xca;&#xa;&#xa;B&#xea;n thu&#xea; c&#xf3; tr&#xe1;ch nhi&#x1ec7;m:&#xa;&#xa;Thanh to&#xe1;n ti&#x1ec1;n thu&#xea; ph&#xf2;ng &#x111;&#xfa;ng th&#x1edd;i h&#x1ea1;n &#x111;&#xe3; th&#x1ecf;a thu&#x1ead;n.&#xa;Thanh to&#xe1;n &#x111;&#x1ea7;y &#x111;&#x1ee7; c&#xe1;c chi ph&#xed; d&#x1ecb;ch v&#x1ee5; ph&#xe1;t sinh nh&#x1b0; &#x111;i&#x1ec7;n, n&#x1b0;&#x1edb;c, internet, v&#x1ec7; sinh, g&#x1eed;i xe ho&#x1eb7;c c&#xe1;c kho&#x1ea3;n ph&#xed; kh&#xe1;c n&#x1ebf;u c&#xf3;.&#xa;S&#x1eed; d&#x1ee5;ng ph&#xf2;ng &#x111;&#xfa;ng m&#x1ee5;c &#x111;&#xed;ch thu&#xea; &#x111;&#x1ec3; &#x1edf;, kh&#xf4;ng s&#x1eed; d&#x1ee5;ng v&#xe0;o m&#x1ee5;c &#x111;&#xed;ch tr&#xe1;i ph&#xe1;p lu&#x1ead;t.&#xa;Gi&#x1eef; g&#xec;n v&#x1ec7; sinh ph&#xf2;ng &#x1edf; v&#xe0; khu v&#x1ef1;c sinh ho&#x1ea1;t chung.&#xa;Kh&#xf4;ng g&#xe2;y m&#x1ea5;t tr&#x1ead;t t&#x1ef1;, &#x1ed3;n &#xe0;o ho&#x1eb7;c &#x1ea3;nh h&#x1b0;&#x1edf;ng &#x111;&#x1ebf;n nh&#x1eef;ng ng&#x1b0;&#x1edd;i xung quanh.&#xa;Kh&#xf4;ng t&#x1ef1; &#xfd; thay &#x111;&#x1ed5;i c&#x1ea5;u tr&#xfa;c, thi&#x1ebf;t k&#x1ebf;, s&#x1eed;a ch&#x1eef;a ho&#x1eb7;c l&#x1eaf;p &#x111;&#x1eb7;t th&#xea;m thi&#x1ebf;t b&#x1ecb; trong ph&#xf2;ng khi ch&#x1b0;a &#x111;&#x1b0;&#x1ee3;c s&#x1ef1; &#x111;&#x1ed3;ng &#xfd; c&#x1ee7;a b&#xea;n cho thu&#xea;.&#xa;Kh&#xf4;ng t&#x1ef1; &#xfd; cho ng&#x1b0;&#x1edd;i kh&#xe1;c thu&#xea; l&#x1ea1;i, &#x1edf; gh&#xe9;p ho&#x1eb7;c chuy&#x1ec3;n nh&#x1b0;&#x1ee3;ng h&#x1ee3;p &#x111;&#x1ed3;ng n&#x1ebf;u ch&#x1b0;a &#x111;&#x1b0;&#x1ee3;c b&#xea;n cho thu&#xea; ch&#x1ea5;p thu&#x1ead;n.&#xa;C&#xf3; tr&#xe1;ch nhi&#x1ec7;m b&#x1ea3;o qu&#x1ea3;n t&#xe0;i s&#x1ea3;n, thi&#x1ebf;t b&#x1ecb; trong ph&#xf2;ng.&#xa;B&#x1ed3;i th&#x1b0;&#x1edd;ng thi&#x1ec7;t h&#x1ea1;i n&#x1ebf;u l&#xe0;m m&#x1ea5;t m&#xe1;t, h&#x1b0; h&#x1ecf;ng t&#xe0;i s&#x1ea3;n do l&#x1ed7;i ch&#x1ee7; quan c&#x1ee7;a m&#xec;nh ho&#x1eb7;c ng&#x1b0;&#x1edd;i do m&#xec;nh &#x111;&#x1b0;a v&#xe0;o ph&#xf2;ng.&#xa;Tu&#xe2;n th&#x1ee7; n&#x1ed9;i quy nh&#xe0; tr&#x1ecd;, quy &#x111;&#x1ecb;nh v&#x1ec1; an ninh, ph&#xf2;ng ch&#xe1;y ch&#x1eef;a ch&#xe1;y v&#xe0; c&#xe1;c quy &#x111;&#x1ecb;nh chung kh&#xe1;c.&#xa;3. TI&#x1ec0;N THU&#xca;, TI&#x1ec0;N C&#x1ecc;C V&#xc0; CHI PH&#xcd; D&#x1eca;CH V&#x1ee4;&#xa;Ti&#x1ec1;n thu&#xea; ph&#xf2;ng &#x111;&#x1b0;&#x1ee3;c thanh to&#xe1;n theo k&#x1ef3; h&#x1ea1;n do hai b&#xea;n th&#x1ecf;a thu&#x1ead;n.&#xa;B&#xea;n thu&#xea; ph&#x1ea3;i thanh to&#xe1;n ti&#x1ec1;n thu&#xea; &#x111;&#xfa;ng ng&#xe0;y ghi trong h&#x1ee3;p &#x111;&#x1ed3;ng.&#xa;N&#x1ebf;u ch&#x1ead;m thanh to&#xe1;n, b&#xea;n thu&#xea; ph&#x1ea3;i th&#xf4;ng b&#xe1;o cho b&#xea;n cho thu&#xea; v&#xe0; &#x111;&#x1b0;&#x1ee3;c b&#xea;n cho thu&#xea; &#x111;&#x1ed3;ng &#xfd;.&#xa;Ti&#x1ec1;n c&#x1ecd;c &#x111;&#x1b0;&#x1ee3;c d&#xf9;ng &#x111;&#x1ec3; &#x111;&#x1ea3;m b&#x1ea3;o vi&#x1ec7;c th&#x1ef1;c hi&#x1ec7;n h&#x1ee3;p &#x111;&#x1ed3;ng v&#xe0; b&#x1ea3;o qu&#x1ea3;n t&#xe0;i s&#x1ea3;n trong ph&#xf2;ng.&#xa;Ti&#x1ec1;n c&#x1ecd;c s&#x1ebd; &#x111;&#x1b0;&#x1ee3;c ho&#xe0;n tr&#x1ea3; khi h&#x1ee3;p &#x111;&#x1ed3;ng k&#x1ebf;t th&#xfa;c &#x111;&#xfa;ng h&#x1ea1;n, b&#xea;n thu&#xea; &#x111;&#xe3; thanh to&#xe1;n &#x111;&#x1ea7;y &#x111;&#x1ee7; c&#xe1;c kho&#x1ea3;n ph&#xed; v&#xe0; kh&#xf4;ng g&#xe2;y h&#x1b0; h&#x1ecf;ng, m&#x1ea5;t m&#xe1;t t&#xe0;i s&#x1ea3;n.&#xa;Tr&#x1b0;&#x1edd;ng h&#x1ee3;p b&#xea;n thu&#xea; vi ph&#x1ea1;m h&#x1ee3;p &#x111;&#x1ed3;ng, t&#x1ef1; &#xfd; ch&#x1ea5;m d&#x1ee9;t h&#x1ee3;p &#x111;&#x1ed3;ng kh&#xf4;ng b&#xe1;o tr&#x1b0;&#x1edb;c ho&#x1eb7;c g&#xe2;y thi&#x1ec7;t h&#x1ea1;i t&#xe0;i s&#x1ea3;n, b&#xea;n cho thu&#xea; c&#xf3; quy&#x1ec1;n kh&#x1ea5;u tr&#x1eeb; ti&#x1ec1;n c&#x1ecd;c &#x111;&#x1ec3; b&#xf9; &#x111;&#x1eaf;p thi&#x1ec7;t h&#x1ea1;i.&#xa;4. TH&#x1edc;I H&#x1ea0;N H&#x1ee2;P &#x110;&#x1ed2;NG&#xa;H&#x1ee3;p &#x111;&#x1ed3;ng c&#xf3; hi&#x1ec7;u l&#x1ef1;c k&#x1ec3; t&#x1eeb; ng&#xe0;y hai b&#xea;n k&#xfd; k&#x1ebf;t.&#xa;Th&#x1edd;i h&#x1ea1;n thu&#xea; ph&#xf2;ng &#x111;&#x1b0;&#x1ee3;c ghi r&#xf5; trong h&#x1ee3;p &#x111;&#x1ed3;ng.&#xa;Khi h&#x1ebf;t th&#x1edd;i h&#x1ea1;n h&#x1ee3;p &#x111;&#x1ed3;ng, n&#x1ebf;u hai b&#xea;n c&#xf3; nhu c&#x1ea7;u ti&#x1ebf;p t&#x1ee5;c thu&#xea; th&#xec; c&#xf3; th&#x1ec3; th&#x1ecf;a thu&#x1ead;n gia h&#x1ea1;n.&#xa;Vi&#x1ec7;c gia h&#x1ea1;n h&#x1ee3;p &#x111;&#x1ed3;ng ph&#x1ea3;i &#x111;&#x1b0;&#x1ee3;c hai b&#xea;n th&#x1ed1;ng nh&#x1ea5;t tr&#x1b0;&#x1edb;c khi h&#x1ee3;p &#x111;&#x1ed3;ng c&#x169; k&#x1ebf;t th&#xfa;c.&#xa;5. CH&#x1ea4;M D&#x1ee8;T H&#x1ee2;P &#x110;&#x1ed2;NG TR&#x1af;&#x1eda;C TH&#x1edc;I H&#x1ea0;N&#xa;N&#x1ebf;u m&#x1ed9;t trong hai b&#xea;n mu&#x1ed1;n ch&#x1ea5;m d&#x1ee9;t h&#x1ee3;p &#x111;&#x1ed3;ng tr&#x1b0;&#x1edb;c th&#x1edd;i h&#x1ea1;n, ph&#x1ea3;i th&#xf4;ng b&#xe1;o cho b&#xea;n c&#xf2;n l&#x1ea1;i &#xed;t nh&#x1ea5;t 30 ng&#xe0;y.&#xa;Tr&#x1b0;&#x1edd;ng h&#x1ee3;p b&#xea;n thu&#xea; t&#x1ef1; &#xfd; r&#x1edd;i &#x111;i m&#xe0; kh&#xf4;ng b&#xe1;o tr&#x1b0;&#x1edb;c theo quy &#x111;&#x1ecb;nh, b&#xea;n cho thu&#xea; c&#xf3; quy&#x1ec1;n kh&#xf4;ng ho&#xe0;n tr&#x1ea3; ti&#x1ec1;n c&#x1ecd;c.&#xa;Tr&#x1b0;&#x1edd;ng h&#x1ee3;p b&#xea;n cho thu&#xea; &#x111;&#x1a1;n ph&#x1b0;&#x1a1;ng ch&#x1ea5;m d&#x1ee9;t h&#x1ee3;p &#x111;&#x1ed3;ng kh&#xf4;ng c&#xf3; l&#xfd; do ch&#xed;nh &#x111;&#xe1;ng v&#xe0; kh&#xf4;ng b&#xe1;o tr&#x1b0;&#x1edb;c, b&#xea;n cho thu&#xea; ph&#x1ea3;i ho&#xe0;n tr&#x1ea3; ti&#x1ec1;n c&#x1ecd;c v&#xe0; c&#xe1;c kho&#x1ea3;n ti&#x1ec1;n c&#xf2;n l&#x1ea1;i n&#x1ebf;u c&#xf3; cho b&#xea;n thu&#xea;.&#xa;Hai b&#xea;n c&#xf3; th&#x1ec3; th&#x1ecf;a thu&#x1ead;n ch&#x1ea5;m d&#x1ee9;t h&#x1ee3;p &#x111;&#x1ed3;ng tr&#x1b0;&#x1edb;c th&#x1edd;i h&#x1ea1;n n&#x1ebf;u kh&#xf4;ng c&#xf2;n nhu c&#x1ea7;u ti&#x1ebf;p t&#x1ee5;c thu&#xea;.&#xa;6. C&#xc1;C TR&#x1af;&#x1edc;NG H&#x1ee2;P VI PH&#x1ea0;M H&#x1ee2;P &#x110;&#x1ed2;NG&#xa;&#xa;B&#xea;n thu&#xea; &#x111;&#x1b0;&#x1ee3;c xem l&#xe0; vi ph&#x1ea1;m h&#x1ee3;p &#x111;&#x1ed3;ng n&#x1ebf;u:&#xa;&#xa;Kh&#xf4;ng thanh to&#xe1;n ti&#x1ec1;n thu&#xea; ho&#x1eb7;c chi ph&#xed; d&#x1ecb;ch v&#x1ee5; &#x111;&#xfa;ng h&#x1ea1;n.&#xa;S&#x1eed; d&#x1ee5;ng ph&#xf2;ng sai m&#x1ee5;c &#x111;&#xed;ch ho&#x1eb7;c vi ph&#x1ea1;m ph&#xe1;p lu&#x1ead;t.&#xa;G&#xe2;y m&#x1ea5;t tr&#x1ead;t t&#x1ef1;, &#x1ea3;nh h&#x1b0;&#x1edf;ng &#x111;&#x1ebf;n an ninh khu v&#x1ef1;c.&#xa;T&#x1ef1; &#xfd; s&#x1eed;a ch&#x1eef;a, thay &#x111;&#x1ed5;i k&#x1ebf;t c&#x1ea5;u ph&#xf2;ng.&#xa;L&#xe0;m h&#x1b0; h&#x1ecf;ng, m&#x1ea5;t m&#xe1;t t&#xe0;i s&#x1ea3;n nh&#x1b0;ng kh&#xf4;ng b&#x1ed3;i th&#x1b0;&#x1edd;ng.&#xa;T&#x1ef1; &#xfd; cho ng&#x1b0;&#x1edd;i kh&#xe1;c thu&#xea; l&#x1ea1;i ho&#x1eb7;c &#x1edf; chung khi ch&#x1b0;a &#x111;&#x1b0;&#x1ee3;c &#x111;&#x1ed3;ng &#xfd;.&#xa;Kh&#xf4;ng tu&#xe2;n th&#x1ee7; n&#x1ed9;i quy nh&#xe0; tr&#x1ecd;.&#xa;&#xa;B&#xea;n cho thu&#xea; &#x111;&#x1b0;&#x1ee3;c xem l&#xe0; vi ph&#x1ea1;m h&#x1ee3;p &#x111;&#x1ed3;ng n&#x1ebf;u:&#xa;&#xa;Kh&#xf4;ng giao ph&#xf2;ng &#x111;&#xfa;ng th&#x1ecf;a thu&#x1ead;n.&#xa;T&#x1ef1; &#xfd; t&#x103;ng ti&#x1ec1;n thu&#xea; khi ch&#x1b0;a c&#xf3; s&#x1ef1; &#x111;&#x1ed3;ng &#xfd; c&#x1ee7;a b&#xea;n thu&#xea;.&#xa;T&#x1ef1; &#xfd; v&#xe0;o ph&#xf2;ng c&#x1ee7;a b&#xea;n thu&#xea; khi kh&#xf4;ng &#x111;&#x1b0;&#x1ee3;c ph&#xe9;p.&#xa;Kh&#xf4;ng s&#x1eed;a ch&#x1eef;a c&#xe1;c h&#x1b0; h&#x1ecf;ng thu&#x1ed9;c tr&#xe1;ch nhi&#x1ec7;m c&#x1ee7;a m&#xec;nh.&#xa;&#x110;&#x1a1;n ph&#x1b0;&#x1a1;ng ch&#x1ea5;m d&#x1ee9;t h&#x1ee3;p &#x111;&#x1ed3;ng tr&#xe1;i v&#x1edb;i th&#x1ecf;a thu&#x1ead;n.&#xa;7. B&#x1ed2;I TH&#x1af;&#x1edc;NG THI&#x1ec6;T H&#x1ea0;I&#xa;B&#xea;n n&#xe0;o g&#xe2;y thi&#x1ec7;t h&#x1ea1;i cho b&#xea;n c&#xf2;n l&#x1ea1;i th&#xec; ph&#x1ea3;i c&#xf3; tr&#xe1;ch nhi&#x1ec7;m b&#x1ed3;i th&#x1b0;&#x1edd;ng.&#xa;M&#x1ee9;c b&#x1ed3;i th&#x1b0;&#x1edd;ng &#x111;&#x1b0;&#x1ee3;c x&#xe1;c &#x111;&#x1ecb;nh d&#x1ef1;a tr&#xea;n thi&#x1ec7;t h&#x1ea1;i th&#x1ef1;c t&#x1ebf; ho&#x1eb7;c theo th&#x1ecf;a thu&#x1ead;n gi&#x1eef;a hai b&#xea;n.&#xa;N&#x1ebf;u t&#xe0;i s&#x1ea3;n trong ph&#xf2;ng b&#x1ecb; h&#x1b0; h&#x1ecf;ng do l&#x1ed7;i c&#x1ee7;a b&#xea;n thu&#xea;, b&#xea;n thu&#xea; ph&#x1ea3;i s&#x1eed;a ch&#x1eef;a, thay th&#x1ebf; ho&#x1eb7;c b&#x1ed3;i th&#x1b0;&#x1edd;ng theo gi&#xe1; tr&#x1ecb; th&#x1ef1;c t&#x1ebf;.&#xa;N&#x1ebf;u h&#x1b0; h&#x1ecf;ng do hao m&#xf2;n t&#x1ef1; nhi&#xea;n, b&#xea;n thu&#xea; kh&#xf4;ng ph&#x1ea3;i ch&#x1ecb;u tr&#xe1;ch nhi&#x1ec7;m b&#x1ed3;i th&#x1b0;&#x1edd;ng.&#xa;8. AN NINH, TR&#x1eac;T T&#x1ef0; V&#xc0; V&#x1ec6; SINH&#xa;B&#xea;n thu&#xea; ph&#x1ea3;i ch&#x1ea5;p h&#xe0;nh c&#xe1;c quy &#x111;&#x1ecb;nh v&#x1ec1; an ninh, tr&#x1ead;t t&#x1ef1; t&#x1ea1;i khu v&#x1ef1;c thu&#xea;.&#xa;Kh&#xf4;ng &#x111;&#x1b0;&#x1ee3;c t&#x1ed5; ch&#x1ee9;c &#x111;&#xe1;nh b&#x1ea1;c, s&#x1eed; d&#x1ee5;ng ch&#x1ea5;t c&#x1ea5;m ho&#x1eb7;c c&#xe1;c h&#xe0;nh vi vi ph&#x1ea1;m ph&#xe1;p lu&#x1ead;t trong ph&#xf2;ng.&#xa;Kh&#xf4;ng &#x111;&#x1b0;&#x1ee3;c g&#xe2;y &#x1ed3;n &#xe0;o, m&#x1ea5;t tr&#x1ead;t t&#x1ef1;, &#x111;&#x1eb7;c bi&#x1ec7;t v&#xe0;o th&#x1edd;i gian ngh&#x1ec9; ng&#x1a1;i.&#xa;B&#xea;n thu&#xea; c&#xf3; tr&#xe1;ch nhi&#x1ec7;m gi&#x1eef; v&#x1ec7; sinh ph&#xf2;ng &#x1edf; v&#xe0; khu v&#x1ef1;c chung.&#xa;R&#xe1;c th&#x1ea3;i ph&#x1ea3;i &#x111;&#x1b0;&#x1ee3;c b&#x1ecf; &#x111;&#xfa;ng n&#x1a1;i quy &#x111;&#x1ecb;nh.&#xa;9. PH&#xd2;NG CH&#xc1;Y CH&#x1eee;A CH&#xc1;Y&#xa;B&#xea;n thu&#xea; kh&#xf4;ng &#x111;&#x1b0;&#x1ee3;c s&#x1eed; d&#x1ee5;ng c&#xe1;c thi&#x1ebf;t b&#x1ecb; &#x111;i&#x1ec7;n, gas ho&#x1eb7;c v&#x1ead;t d&#x1ee5;ng d&#x1ec5; ch&#xe1;y n&#x1ed5; kh&#xf4;ng an to&#xe0;n.&#xa;Kh&#xf4;ng t&#x1ef1; &#xfd; c&#xe2;u m&#x1eaf;c &#x111;i&#x1ec7;n, l&#x1eaf;p th&#xea;m thi&#x1ebf;t b&#x1ecb; ti&#xea;u th&#x1ee5; &#x111;i&#x1ec7;n c&#xf4;ng su&#x1ea5;t l&#x1edb;n khi ch&#x1b0;a &#x111;&#x1b0;&#x1ee3;c b&#xea;n cho thu&#xea; &#x111;&#x1ed3;ng &#xfd;.&#xa;Khi ph&#xe1;t hi&#x1ec7;n s&#x1ef1; c&#x1ed1; ch&#xe1;y n&#x1ed5;, r&#xf2; r&#x1ec9; &#x111;i&#x1ec7;n, n&#x1b0;&#x1edb;c ho&#x1eb7;c c&#xe1;c t&#xec;nh hu&#x1ed1;ng nguy hi&#x1ec3;m kh&#xe1;c, b&#xea;n thu&#xea; ph&#x1ea3;i b&#xe1;o ngay cho b&#xea;n cho thu&#xea; &#x111;&#x1ec3; x&#x1eed; l&#xfd;.&#xa;Hai b&#xea;n c&#xf3; tr&#xe1;ch nhi&#x1ec7;m tu&#xe2;n th&#x1ee7; c&#xe1;c quy &#x111;&#x1ecb;nh v&#x1ec1; ph&#xf2;ng ch&#xe1;y ch&#x1eef;a ch&#xe1;y.&#xa;10. &#x110;I&#x1ec0;U KHO&#x1ea2;N CHUNG&#xa;Hai b&#xea;n cam k&#x1ebf;t th&#x1ef1;c hi&#x1ec7;n &#x111;&#xfa;ng c&#xe1;c &#x111;i&#x1ec1;u kho&#x1ea3;n &#x111;&#xe3; ghi trong h&#x1ee3;p &#x111;&#x1ed3;ng.&#xa;M&#x1ecd;i s&#x1eed;a &#x111;&#x1ed5;i, b&#x1ed5; sung h&#x1ee3;p &#x111;&#x1ed3;ng ph&#x1ea3;i &#x111;&#x1b0;&#x1ee3;c hai b&#xea;n th&#x1ed1;ng nh&#x1ea5;t.&#xa;Trong qu&#xe1; tr&#xec;nh th&#x1ef1;c hi&#x1ec7;n h&#x1ee3;p &#x111;&#x1ed3;ng, n&#x1ebf;u ph&#xe1;t sinh tranh ch&#x1ea5;p, hai b&#xea;n &#x1b0;u ti&#xea;n gi&#x1ea3;i quy&#x1ebf;t b&#x1eb1;ng th&#x1b0;&#x1a1;ng l&#x1b0;&#x1ee3;ng.&#xa;Tr&#x1b0;&#x1edd;ng h&#x1ee3;p kh&#xf4;ng th&#x1ec3; t&#x1ef1; th&#x1ecf;a thu&#x1ead;n, tranh ch&#x1ea5;p s&#x1ebd; &#x111;&#x1b0;&#x1ee3;c gi&#x1ea3;i quy&#x1ebf;t theo quy &#x111;&#x1ecb;nh c&#x1ee7;a ph&#xe1;p lu&#x1ead;t.&#xa;H&#x1ee3;p &#x111;&#x1ed3;ng &#x111;&#x1b0;&#x1ee3;c l&#x1ead;p th&#xe0;nh c&#xe1;c b&#x1ea3;n c&#xf3; gi&#xe1; tr&#x1ecb; ph&#xe1;p l&#xfd; nh&#x1b0; nhau, m&#x1ed7;i b&#xea;n gi&#x1eef; m&#x1ed9;t b&#x1ea3;n.&#xa;H&#x1ee3;p &#x111;&#x1ed3;ng c&#xf3; hi&#x1ec7;u l&#x1ef1;c k&#x1ec3; t&#x1eeb; ng&#xe0;y k&#xfd;."/>
+                <Property name="wrapStyleWord" type="boolean" value="true"/>
+                <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+                  <Border info="org.netbeans.modules.form.compat2.border.LineBorderInfo">
+                    <LineBorder>
+                      <Color PropertyName="color" blue="cc" green="cc" red="cc" type="rgb"/>
+                    </LineBorder>
+                  </Border>
+                </Property>
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Component class="javax.swing.JLabel" name="jLabel16">
+          <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="ff" green="ff" red="ff" type="rgb"/>
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" size="18" style="1"/>
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0"/>
+            <Property name="text" type="java.lang.String" value="&#x110;i&#x1ec1;u kho&#x1ea3;n h&#x1ee3;p &#x111;&#x1ed3;ng"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JButton" name="jButton1">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" size="12" style="1"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="&lt;&lt; Quay l&#x1ea1;i"/>
+            <Property name="borderPainted" type="boolean" value="false"/>
+            <Property name="contentAreaFilled" type="boolean" value="false"/>
+            <Property name="focusPainted" type="boolean" value="false"/>
+          </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton1ActionPerformed"/>
+          </Events>
+        </Component>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>
